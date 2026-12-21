@@ -13,7 +13,17 @@ I turn everyday problems into practical tools, with a focus on clear interfaces 
 
 ---
 
-## 🏡 Connected home
+## 📱 Apps
+
+Practical apps built for everyday life.
+
+| App | What it does | Platform |
+| --- | --- | --- |
+| [Briefing](https://briefing-app.astrit.dev/) | A calm meeting dashboard that brings Google Calendar into a clear view of what's next. [Mac App Store](https://apps.apple.com/app/id6819395968) | macOS |
+| [Photo Paper](https://paperstudio.astrit.dev/) | Create custom photo collages and export print-ready A4 PDF and JPEG files. | Web |
+| [Daily Expenses](https://daily-expenses.astrit.dev/) | Track everyday spending, categories and reports offline, with optional iCloud backups. | iOS · iPadOS |
+
+## 🏡 Home Assistant
 
 Tools that make your home easier to understand, control, and enjoy.
 
@@ -27,6 +37,8 @@ Your home as an interactive 3D model. Connect rooms, floors, and devices to Home
 
 **Home Assistant · Three.js · JavaScript**
 
+[Product page](https://astrit.dev/3d-rooms/)
+
 📱 [**3D Rooms for Home**](https://github.com/astritzeqiri/ha-3d-rooms-ios-viewer) — the companion iPhone and iPad app, with widgets and quick launch controls.
 
 </td>
@@ -37,6 +49,8 @@ Your home as an interactive 3D model. Connect rooms, floors, and devices to Home
 Your home, at a glance on the iPhone Lock Screen and Dynamic Island. Design custom activities in Home Assistant with a visual editor, progress, timers, and action buttons.
 
 **Home Assistant · SwiftUI · Python**
+
+[Product page](https://astrit.dev/home-live-activities/)
 
 </td>
 </tr>
@@ -49,6 +63,8 @@ A clearer view of your Slovenian electricity use. Bring Moj Elektro meter histor
 
 **Home Assistant · Energy · Python**
 
+[Product page](https://astrit.dev/moj-elektro-plus/)
+
 </td>
 <td width="50%" valign="top">
 
@@ -58,11 +74,24 @@ Manage your proxy hosts from Home Assistant. Create, duplicate, enable, and disa
 
 **Home Assistant · MQTT · JavaScript**
 
+[Product page](https://astrit.dev/npm-control/)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🐳 [Portainer Control](https://astrit.dev/portainer-control/)
+
+A Home Assistant add-on project for managing Portainer stacks and containers, with planned MQTT integration and live status updates.
+
+**Home Assistant · Portainer · MQTT** — Private preview; not publicly available to install.
+
 </td>
 </tr>
 </table>
 
-## 🛠️ Developer tools & side projects
+## 🛠️ Developer Tools
 
 Less friction in the workday. More room for the things you enjoy.
 
@@ -76,6 +105,8 @@ Know what needs your attention next. A local board that brings together tickets,
 
 **Python · Developer workflows · Local tools**
 
+[Product page](https://astrit.dev/tickets-board/)
+
 </td>
 <td width="50%" valign="top">
 
@@ -84,6 +115,8 @@ Know what needs your attention next. A local board that brings together tickets,
 Find the best moments in Counter-Strike 2 demos, then cut them from your match recordings. Pick players, explore highlights, and build a clip gallery from a web dashboard or CLI.
 
 **Python · FastAPI · React · FFmpeg**
+
+[Product page](https://astrit.dev/cs-clipper/)
 
 </td>
 </tr>
