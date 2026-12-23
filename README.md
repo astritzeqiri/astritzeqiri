@@ -81,11 +81,13 @@ Manage your proxy hosts from Home Assistant. Create, duplicate, enable, and disa
 <tr>
 <td colspan="2" valign="top">
 
-### 🐳 [Portainer Control](https://astrit.dev/portainer-control/)
+### 🐳 [Portainer Control](https://github.com/astritzeqiri/portainer-control-ha)
 
-A Home Assistant add-on project for managing Portainer stacks and containers, with planned MQTT integration and live status updates.
+Your Docker stacks and containers, controlled from Home Assistant. Start, stop, and restart containers, redeploy stacks with fresh images, and add the ones you choose to dashboards and automations through MQTT.
 
-**Home Assistant · Portainer · MQTT** — Private preview; not publicly available to install.
+**Home Assistant · Portainer · MQTT · JavaScript**
+
+[Product page](https://astrit.dev/portainer-control/)
 
 </td>
 </tr>
